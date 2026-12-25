@@ -6,5 +6,6 @@ class profile_ldap_server {
 
   include profile_ldap_server::crontab
   include profile_ldap_server::firewall
+  include profile_ldap_server::backups
 
 }
